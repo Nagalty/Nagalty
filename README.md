@@ -1,16 +1,36 @@
-## Hi there 👋
+# Nagalty
 
-<!--
-**Nagalty/Nagalty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Créateur de mods, outils et projets autour du jeu vidéo.
 
-Here are some ideas to get you started:
+## 🚀 Star Citizen
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### SC Atlas
+Outils et données communautaires pour Star Citizen.  
+➡️ [Voir le projet](https://github.com/nagalty/sc-atlas)
+
+### SCMDB FR
+Traduction française des données SCMDB.  
+➡️ [Voir le projet](https://github.com/nagalty/scmdb-fr)
+
+---
+## 🎒 SPT
+
+### Bigger Stash
+Agrandissement configurable et sécurisé de la réserve pour SPT.  
+➡️ [Voir le projet](https://github.com/nagalty/bigger-stash)
+
+### Nagalty French Translation
+Traduction française communautaire pour SPT.  
+*Dépôt bientôt disponible.*
+
+### Mail Timer Control
+Contrôle des délais de messagerie, récompenses et ventes pour SPT.  
+*Dépôt bientôt disponible.*
+
+---
+
+## 🔗 Me retrouver
+
+- YouTube : **@Nagalty-YT**
+- Twitch : **nagalty**
+- GitHub : [github.com/nagalty](https://github.com/nagalty)
