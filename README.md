@@ -52,6 +52,6 @@ Extension pour CraftQueue améliorant la sélection automatique des objets conso
 
 ## 🔗 Me retrouver
 
-- YouTube : **@Nagalty-YT**
-- Twitch : **nagalty**
+- YouTube : [youtube.com/nagalty](https://www.youtube.com/@Nagalty-YT)
+- Twitch : [twitch.tv/nagalty](https://www.twitch.tv/nagalty)
 - GitHub : [github.com/nagalty](https://github.com/nagalty)
