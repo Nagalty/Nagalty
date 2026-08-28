@@ -12,7 +12,16 @@ Outils et données communautaires pour Star Citizen.
 Traduction française des données SCMDB.  
 ➡️ [Voir le projet](https://github.com/nagalty/scmdb-fr)
 
+### BKSI Command
+Application interne développée pour Black Sun Initiative autour de Star Citizen.
+
+Gestion Corpo des activités, participants, stocks, raffinage, commerce
+et outils communautaires.
+
+🔒 Projet privé — développement actif.
+
 ---
+
 ## 🎒 SPT
 
 ### Bigger Stash
