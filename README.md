@@ -21,7 +21,7 @@ Agrandissement configurable et sécurisé de la réserve pour SPT.
 
 ### Nagalty French Translation
 Traduction française communautaire pour SPT.  
-*Dépôt bientôt disponible.*
+➡️ [Voir le projet](https://github.com/Nagalty/nagalty-french-translation-spt)
 
 ### Mail Timer Control
 Contrôle des délais de messagerie, récompenses et ventes pour SPT.  
