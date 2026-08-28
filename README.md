@@ -23,9 +23,21 @@ Agrandissement configurable et sécurisé de la réserve pour SPT.
 Traduction française communautaire pour SPT.  
 ➡️ [Voir le projet](https://github.com/Nagalty/nagalty-french-translation-spt)
 
-### Mail Timer Control
-Contrôle des délais de messagerie, récompenses et ventes pour SPT.  
-*Dépôt bientôt disponible.*
+---
+
+### 🧪 SPT — En développement
+
+#### Mail Timer Control
+Contrôle configurable des délais de messagerie, récompenses et ventes pour SPT.  
+🚧 En développement / phase de test.
+
+#### Audio Recovery Fix
+Correctif expérimental visant à récupérer l'audio lorsque Tarkov devient totalement muet.  
+🚧 En phase de test.
+
+#### CraftQueue Smart Selection
+Extension pour CraftQueue améliorant la sélection automatique des objets consommés lors des crafts.  
+🚧 En développement — nécessite CraftQueue.
 
 ---
 
