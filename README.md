@@ -32,6 +32,10 @@ Agrandissement configurable et sécurisé de la réserve pour SPT.
 Traduction française communautaire pour SPT.  
 ➡️ [Voir le projet](https://github.com/Nagalty/nagalty-french-translation-spt)
 
+### Ammo Caliber Labels
+Affiche le calibre directement sur les piles de munitions dans l'inventaire SPT.
+➡️ [Voir le projet](https://github.com/Nagalty/ammo-caliber-labels)
+
 ---
 
 ### 🧪 SPT — En développement
