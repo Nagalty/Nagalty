@@ -33,7 +33,7 @@ Traduction française communautaire pour SPT.
 ➡️ [Voir le projet](https://github.com/Nagalty/nagalty-french-translation-spt)
 
 ### Ammo Caliber Labels
-Affiche le calibre directement sur les piles de munitions dans l'inventaire SPT.
+Affiche le calibre directement sur les piles de munitions dans l'inventaire SPT.  
 ➡️ [Voir le projet](https://github.com/Nagalty/ammo-caliber-labels)
 
 ---
