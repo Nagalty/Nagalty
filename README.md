@@ -40,6 +40,10 @@ Affiche le calibre directement sur les piles de munitions dans l'inventaire SPT.
 
 ### 🧪 SPT — En développement
 
+#### SPT Event Manager
+Revivez les events d'Escape From Tarkov, Cultists Hunting, Halloween 2023... le tout accompagné d'un mode "event dynamique".  
+🚧 En développement / phase de test.
+
 #### Mail Timer Control
 Contrôle configurable des délais de messagerie, récompenses et ventes pour SPT.  
 🚧 En développement / phase de test.
