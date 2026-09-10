@@ -24,6 +24,10 @@ et outils communautaires.
 
 ## 🎒 SPT
 
+### Ammo Caliber Labels
+Affiche le calibre directement sur les piles de munitions dans l'inventaire SPT.  
+➡️ [Voir le projet](https://github.com/Nagalty/ammo-caliber-labels)
+
 ### Bigger Stash
 Agrandissement configurable et sécurisé de la réserve pour SPT.  
 ➡️ [Voir le projet](https://github.com/nagalty/bigger-stash)
@@ -32,17 +36,13 @@ Agrandissement configurable et sécurisé de la réserve pour SPT.
 Traduction française communautaire pour SPT.  
 ➡️ [Voir le projet](https://github.com/Nagalty/nagalty-french-translation-spt)
 
-### Ammo Caliber Labels
-Affiche le calibre directement sur les piles de munitions dans l'inventaire SPT.  
-➡️ [Voir le projet](https://github.com/Nagalty/ammo-caliber-labels)
+### SPT Event Manager
+Framework complet de gestion d'événements pour SPT : événements dynamiques et narratifs, planification, activation manuelle, historique, récupération et interface Web.  
+➡️ [Voir le projet](https://github.com/Nagalty/SPT-Event-Manager)
 
 ---
 
 ### 🧪 SPT — En développement
-
-#### SPT Event Manager
-Revivez les events d'Escape From Tarkov, Cultists Hunting, Halloween 2023... le tout accompagné d'un mode "event dynamique".  
-🚧 En développement / phase de test.
 
 #### Mail Timer Control
 Contrôle configurable des délais de messagerie, récompenses et ventes pour SPT.  
